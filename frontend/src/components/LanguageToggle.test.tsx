@@ -15,7 +15,9 @@ describe('LanguageToggle', () => {
         <LanguageToggle />
       </I18nextProvider>,
     );
-    expect(screen.getByRole('button', { name: /tamil/i })).toBeTruthy();
+    const button = screen.getByRole('button', { name: /toggle language/i });
+    expect(button).toBeTruthy();
+    expect(button.textContent).toMatch(/தமிழ்/);
   });
 
   it('swaps the rendered text to English label after toggle (Phase 8 smoke test)', () => {
