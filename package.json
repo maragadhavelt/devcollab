@@ -1,0 +1,32 @@
+{
+  "name": "kisandrone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agricultural drone coordination platform — Codex India Hackathon 2026",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "build": "npm run build -w @kisandrone/shared && npm run build -w @kisandrone/backend && npm run build -w @kisandrone/frontend",
+    "dev": "concurrently -n shared,backend,frontend -c cyan,magenta,green \"npm:dev:shared\" \"npm:dev:backend\" \"npm:dev:frontend\"",
+    "dev:shared": "npm run dev -w @kisandrone/shared",
+    "dev:backend": "npm run dev -w @kisandrone/backend",
+    "dev:frontend": "npm run dev -w @kisandrone/frontend",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write \"**/*.{ts,tsx,json,css,md}\"",
+    "test": "npm run test -w @kisandrone/shared && npm run test -w @kisandrone/backend && npm run test -w @kisandrone/frontend"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "concurrently": "^9.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.3.0",
+    "typescript": "^5.5.0"
+  }
+}

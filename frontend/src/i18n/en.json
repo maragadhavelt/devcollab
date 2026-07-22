@@ -1,0 +1,49 @@
+{
+  "app": {
+    "title": "KisanDrone",
+    "subtitle": "Agricultural Drone Coordination — Madurai Region"
+  },
+  "status": {
+    "idle": "Idle",
+    "active": "Active",
+    "returning": "Returning",
+    "fault": "Fault"
+  },
+  "zone_type": {
+    "no_fly": "No-Fly Zone",
+    "crop_priority": "Crop Priority",
+    "charging_pad": "Charging Pad"
+  },
+  "panels": {
+    "fleet": "Fleet",
+    "agent_log": "Coordination Agent — Live Decisions",
+    "map": "Live Map"
+  },
+  "labels": {
+    "battery": "Battery",
+    "mission": "Mission",
+    "last_decision": "Last agent action",
+    "no_decisions_yet": "No agent decisions yet — drones will start moving shortly.",
+    "drones": "{{count}} drones",
+    "connected_clients": "connected clients",
+    "seconds_ago": "{{s}}s ago",
+    "now": "just now"
+  },
+  "actions": {
+    "trigger_conflict": "Trigger Test Conflict",
+    "language_toggle": "தமிழ்"
+  },
+  "connection": {
+    "connecting": "Connecting…",
+    "connected": "Connected",
+    "reconnecting": "Reconnecting…",
+    "disconnected": "Disconnected"
+  },
+  "decision_type": {
+    "reroute": "Reroute",
+    "conflict_resolved": "Conflict Resolved",
+    "no_fly_violation_prevented": "No-Fly Prevented",
+    "mission_assigned": "Mission Assigned",
+    "low_battery_return": "Low Battery Return"
+  }
+}

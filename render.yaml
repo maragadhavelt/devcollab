@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: kisandrone-backend
+    runtime: node
+    plan: free
+    region: singapore
+    branch: main
+    rootDir: backend
+    buildCommand: npm install --workspace @kisandrone/shared --workspace @kisandrone/backend && npm run build -w @kisandrone/shared && npm run build -w @kisandrone/backend
+    startCommand: npm run start -w @kisandrone/backend
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22.0.0
+      - key: PORT
+        value: 4000
+      - key: DB_PATH
+        # Render free tier has no persistent disk — leave this as a local file
+        # and rely on the idempotent seed (db/seed.ts) to self-heal on boot.
+        # To preserve state across redeploys, attach a paid Disk and set this
+        # to /data/kisandrone.sqlite.
+        value: ./data/kisandrone.sqlite

@@ -1,0 +1,49 @@
+{
+  "app": {
+    "title": "கிசான்டிரோன்",
+    "subtitle": "விவசாய ட்ரோன் ஒருங்கிணைப்பு — மதுரை பகுதி"
+  },
+  "status": {
+    "idle": "ஓய்வில்",
+    "active": "செயலில்",
+    "returning": "திரும்புகிறது",
+    "fault": "கோளாறு"
+  },
+  "zone_type": {
+    "no_fly": "பறக்க-முடியாத பகுதி",
+    "crop_priority": "பயிர் முன்னுரிமை",
+    "charging_pad": "சார்ஜிங் தளம்"
+  },
+  "panels": {
+    "fleet": "ட்ரோன் படை",
+    "agent_log": "ஒருங்கிணைப்பு முகவர் — நேரடி முடிவுகள்",
+    "map": "நேரடி வரைபடம்"
+  },
+  "labels": {
+    "battery": "பேட்டரி",
+    "mission": "பணி",
+    "last_decision": "முகவரின் கடைசி செயல்",
+    "no_decisions_yet": "இன்னும் முகவர் முடிவுகள் இல்லை — ட்ரோன்கள் சிறிது நேரத்தில் நகரத் தொடங்கும்.",
+    "drones": "{{count}} ட்ரோன்கள்",
+    "connected_clients": "இணைக்கப்பட்ட கிளையன்ட்கள்",
+    "seconds_ago": "{{s}} விநாடிகளுக்கு முன்",
+    "now": "இப்போது"
+  },
+  "actions": {
+    "trigger_conflict": "சோதனை மோதலைத் தூண்டு",
+    "language_toggle": "English"
+  },
+  "connection": {
+    "connecting": "இணைக்கிறது…",
+    "connected": "இணைக்கப்பட்டது",
+    "reconnecting": "மீண்டும் இணைக்கிறது…",
+    "disconnected": "துண்டிக்கப்பட்டது"
+  },
+  "decision_type": {
+    "reroute": "திசைமாற்றம்",
+    "conflict_resolved": "மோதல் தீர்க்கப்பட்டது",
+    "no_fly_violation_prevented": "பறக்க-முடியாத பகுதி தடுக்கப்பட்டது",
+    "mission_assigned": "பணி ஒதுக்கப்பட்டது",
+    "low_battery_return": "குறைந்த பேட்டரி — திரும்பம்"
+  }
+}
